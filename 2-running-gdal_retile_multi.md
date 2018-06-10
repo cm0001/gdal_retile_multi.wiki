@@ -2,7 +2,7 @@ Example of running gdal_retile_multi_n_n<br>
 The workflow is:<br>
 1. copy & rename gdal_retile_multi_N_n.py as many as you want/need (& your computing architecture can handle)<br>
    I like to rename the files in the format gdal_retile_multi_(total # processes)_(this file's process #)<br><br>
-2. edit variables "totalProcs" and "thisProc" in each file. Set these variables to the total number of gdal_retile_multi files (total # processes) used to pyramid the raster dataset and each file's "process number"<br><br>
+2. edit variables "totalProcs" and "thisProc" in each file. Set these variables to the total number of gdal_retile_multi files (total # processes) used and each file's "process number"<br><br>
 Ex.<br>Using 16 gdal_retile_multi files you would make 16 copies of the file and edit each file setting "totalProcs=16" and "thisProc=1,2,3...16" and you would probably want to rename each file to something like gdal_retile_multi_16_1.py, gdal_retile_multi_16_2.py ...etc.<br><br>
 3. run each in its own command window like in the image below<br><br>
 
