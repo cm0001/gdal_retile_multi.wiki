@@ -1,4 +1,4 @@
-I am not a programmer, so this code - although perfectly functional - could use help.<br>
+I am not a programmer so this code - although perfectly functional - could use help.<br>
 
 The current limitation is the files must be run once to create the base pyramid layer (level = 0) like so:<br>
 
