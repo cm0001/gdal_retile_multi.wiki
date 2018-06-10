@@ -7,7 +7,7 @@ gdal_retile_multi_16_2.py -v -r bilinear **-levels 1** -useDirForEachRow -ps 204
 ...<br>
 gdal_retile_multi_16_16.py -v -r bilinear **-levels 1** -useDirForEachRow -ps 2048 2048 -co "TILED=YES"  -co "BLOCKXSIZE=512" -co "BLOCKYSIZE=512"  -targetDir \\\\somedir \\\\someraster<br>
 
-Then all re-ran to establish all other pyramid levels (levels > 0)<br>
+then all re-ran to establish all other pyramid levels (levels > 0) like so:<br>
 
 C:\>gdal_retile_multi_16_1.py -v -r bilinear **–pyramidOnly -levels 8** -useDirForEachRow -ps 2048 2048 -co "TILED=YES"  -co "BLOCKXSIZE=512" -co "BLOCKYSIZE=512"  -targetDir \\\\somedir \\\\someraster<br>
 gdal_retile_multi_16_2.py -v -r bilinear **–pyramidOnly -levels 8** -useDirForEachRow -ps 2048 2048 -co "TILED=YES"  -co "BLOCKXSIZE=512" -co "BLOCKYSIZE=512"  -targetDir \\\\somedir \\\\someraster<br>
