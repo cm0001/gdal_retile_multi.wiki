@@ -2,16 +2,16 @@ I am not a programmer so this code - although perfectly functional - could use h
 
 The current limitation is: the files must be run once to create the base pyramid layer (level = 0) like so:<br>
 
-gdal_retile_multi_16_1.py -v -r bilinear **-levels 1** -useDirForEachRow -ps 2048 2048 -co "TILED=YES"  -co "BLOCKXSIZE=512" -co "BLOCKYSIZE=512"  -targetDir \\\\somedir \\\\someraster<br>
-gdal_retile_multi_16_2.py -v -r bilinear **-levels 1** -useDirForEachRow -ps 2048 2048 -co "TILED=YES"  -co "BLOCKXSIZE=512" -co "BLOCKYSIZE=512"  -targetDir \\\\somedir \\\\someraster<br>
-...<br>
-gdal_retile_multi_16_16.py -v -r bilinear **-levels 1** -useDirForEachRow -ps 2048 2048 -co "TILED=YES"  -co "BLOCKXSIZE=512" -co "BLOCKYSIZE=512"  -targetDir \\\\somedir \\\\someraster<br>
+**gdal_retile_multi_16_1**.py -v -r bilinear **-levels 1** -useDirForEachRow -ps 2048 2048 -co "TILED=YES"  -co "BLOCKXSIZE=512" -co "BLOCKYSIZE=512"  -targetDir \\\\somedir \\\\someraster<br><br>
+**gdal_retile_multi_16_2**.py -v -r bilinear **-levels 1** -useDirForEachRow -ps 2048 2048 -co "TILED=YES"  -co "BLOCKXSIZE=512" -co "BLOCKYSIZE=512"  -targetDir \\\\somedir \\\\someraster<br><br>
+... more copies ...<br><br>
+**gdal_retile_multi_16_16**.py -v -r bilinear **-levels 1** -useDirForEachRow -ps 2048 2048 -co "TILED=YES"  -co "BLOCKXSIZE=512" -co "BLOCKYSIZE=512"  -targetDir \\\\somedir \\\\someraster<br><br>
 
 then all re-ran to establish all other pyramid levels (levels > 0) like the following:<br>
 
-gdal_retile_multi_16_1.py -v -r bilinear **–pyramidOnly -levels 8** -useDirForEachRow -ps 2048 2048 -co "TILED=YES"  -co "BLOCKXSIZE=512" -co "BLOCKYSIZE=512"  -targetDir \\\\somedir \\\\someraster<br>
-gdal_retile_multi_16_2.py -v -r bilinear **–pyramidOnly -levels 8** -useDirForEachRow -ps 2048 2048 -co "TILED=YES"  -co "BLOCKXSIZE=512" -co "BLOCKYSIZE=512"  -targetDir \\\\somedir \\\\someraster<br>
-...<br>
-gdal_retile_multi_16_16.py -v -r bilinear **–pyramidOnly -levels 8** -useDirForEachRow -ps 2048 2048 -co "TILED=YES"  -co "BLOCKXSIZE=512" -co "BLOCKYSIZE=512"  -targetDir \\\\somedir \\\\someraster<br><br>
+**gdal_retile_multi_16_1**.py -v -r bilinear **–pyramidOnly -levels 8** -useDirForEachRow -ps 2048 2048 -co "TILED=YES"  -co "BLOCKXSIZE=512" -co "BLOCKYSIZE=512"  -targetDir \\\\somedir \\\\someraster<br><br>
+**gdal_retile_multi_16_2**.py -v -r bilinear **–pyramidOnly -levels 8** -useDirForEachRow -ps 2048 2048 -co "TILED=YES"  -co "BLOCKXSIZE=512" -co "BLOCKYSIZE=512"  -targetDir \\\\somedir \\\\someraster<br><br>
+... more copies ...<br><br>
+**gdal_retile_multi_16_16**.py -v -r bilinear **–pyramidOnly -levels 8** -useDirForEachRow -ps 2048 2048 -co "TILED=YES"  -co "BLOCKXSIZE=512" -co "BLOCKYSIZE=512"  -targetDir \\\\somedir \\\\someraster<br><br>
 
 I think with some help, the code could be edited to allow use like the classic gdal_retile.py 
