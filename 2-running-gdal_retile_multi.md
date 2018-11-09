@@ -9,3 +9,5 @@ Ex.<br>Using 16 gdal_retile_multi files you would make 16 copies of the file and
 ![running_gdal_retile_multi_n_n](https://github.com/cm0001/gdal_retile_multi/blob/master/blob/master/img/running_gdal_retile_multi_n_n.png)
 <br><br>
 As each level is completed, fewer and fewer processes are needed and they just drop out until the last level is completed by the single remaining 'gdal_retile_multi' process.
+
+Once the pyramids have been created you are ready to tile and serve them via web services provided by software like [Geoserver](http://geoserver.org/)/[GeoWebCache](https://www.geowebcache.org/)
