@@ -1,4 +1,4 @@
-Example of running gdal_retile_multi_n_n<br>
+Example of running gdal_retile_multi_N_p<br>
 The workflow is:<br>
 1. copy & rename gdal_retile_multi_N_p.py as many times as you want/need. Keep in mind how many simultaneous gdal_retile processes your computer's architecture could run effectively.<br>
    I like to rename the files in the format gdal_retile_multi_(total processes/files)_(this file's process).py<br><br>
