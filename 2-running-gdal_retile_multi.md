@@ -2,7 +2,7 @@ Example of running gdal_retile_multi_N_p<br>
 The workflow is:<br>
 1. copy & rename gdal_retile_multi_N_p.py as many times as you want/need.<br>
    I like to rename the files in the format gdal_retile_multi_(total processes/files)_(this file's process).py<br><br>
-2. edit variables "totalProcs" and "thisProc" in each file (they both occur twice at the bottom of the gdal_retile_multi_N_p.py code). Set these variables to the total number of gdal_retile_multi files used<br>
+2. edit variables "totalProcs" and "thisProc" in each file (they both occur twice at the bottom of the gdal_retile_multi_N_p.py code). Edit these variables like so:<br>
    totalProc = total number of processes (ex. 16) and<br>
    thisProc = the current file's process number (ex. 1, 2, 3...16)<br><br>
 Ex.<br>gdal_retile_multi_16_1.py, gdal_retile_multi_16_2.py ... gdal_retile_multi_16_16.py .<br><br>
