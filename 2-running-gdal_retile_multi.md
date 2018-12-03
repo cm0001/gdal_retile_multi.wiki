@@ -7,7 +7,7 @@ The workflow is:<br>
    totalProc = total number of processes (ex. 16) and<br>
    thisProc = the current file's process number (ex. 1, 2, 3...16)<br><br>
 3. Place files in the same directory where your installation of GDAL has placed gdal_retile. Run each in its own command window like in the image below<br><br>
-
+<a href="url"><img src="https://github.com/cm0001/gdal_retile_multi/blob/master/blob/master/img/running_gdal_retile_multi_n_n.png" align="left" height="48" width="48" ></a>
 ![running_gdal_retile_multi_N_p](https://github.com/cm0001/gdal_retile_multi/blob/master/blob/master/img/running_gdal_retile_multi_n_n.png)
 <br><br>
 As each level is completed, fewer and fewer processes are needed and they just drop out until the last level is completed by the single remaining 'gdal_retile_multi_N_p' process.
