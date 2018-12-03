@@ -5,6 +5,9 @@ The workflow is:<br>
 2. Place files in the same directory where your installation of GDAL has placed gdal_retile. If multiple computers/servers are used, repeat this process for all machines involved. Run each **gdal_retile_multi** script in its own command window like the example below (16 separate gdal_retile_multi scripts are being ran against 1 large virtual raster).<br><br>
 (**NOTE:** Avoid mistakenly running copies of the same gdal_retile_multi process. For example do not run two gdal_retile_multi_16_1.py's on the same dataset or your pyramid tiles may double in size/be corrupted due to overwriting. This is the reason for the file naming convention.)<br><br>
 
+
+[![](https://github.com/cm0001/gdal_retile_multi/blob/master/blob/master/img/running_gdal_retile_multi_n_n.png)](https://github.com/cm0001/gdal_retile_multi/blob/master/blob/master/img/running_gdal_retile_multi_n_n.png)
+
 <a href="https://github.com/cm0001/gdal_retile_multi/wiki/2-running-gdal_retile_multi"><img src="https://github.com/cm0001/gdal_retile_multi/blob/master/blob/master/img/running_gdal_retile_multi_n_n.png" align="left" height="800" width="1400" ></a>
 
 <br><br>
