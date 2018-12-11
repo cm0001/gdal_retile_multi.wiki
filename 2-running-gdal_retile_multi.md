@@ -8,6 +8,6 @@ Keep the number of computers used, their architecture and workload in mind. For 
 (**NOTE:** Avoid mistakenly running copies of the same gdal_retile_multi process. For example do not run two gdal_retile_multi_16_1.py's on the same dataset or your pyramid tiles may double in size or be corrupted due to overwriting. This is the reason for the file naming convention.)<br>
 <img src="https://github.com/cm0001/gdal_retile_multi/blob/master/blob/master/img/running_gdal_retile_multi_N_p.png" width="883" height="497">
 <br><br>
-As each level is completed, fewer and fewer processes are needed and they just drop out until the last level is completed by the single remaining 'gdal_retile_multi_N_p' process.
+As each level is completed, unneeded processes drop out until the last level is completed by the single remaining 'gdal_retile_multi_N_p' process.
 <br>
 Once the imagepyramid tiles have been created you are ready to optionally tile cache them further and serve them via web services provided by software like [Geoserver](http://geoserver.org/)/[GeoWebCache](https://www.geowebcache.org/).
