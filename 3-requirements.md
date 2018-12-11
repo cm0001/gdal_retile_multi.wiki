@@ -1,3 +1,3 @@
 In addition to a working installation of GDAL you will also need the<br><br>
 [NumPy package](http://www.numpy.org/) installed with your Python installation.<br><br>
-PC('s)/server(s) having generous RAM and multi-core cpu architecture is highly recommended.
+PC('s)/server(s) having generous RAM and multi-core cpu architecture is highly recommended. The machines must also reside on the same network hosting the location of the imagepyramid output folder.
